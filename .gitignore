@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# VS Code local settings
+.vscode/
+# Large processed dataset
+DATA/CLEANED/full_dataset/cleaned_products_full.csv
+DATA/RAW/meta_All_Beauty.json.gz
